@@ -1,6 +1,6 @@
 # Jonathan Garrett Jr.
 
-Founder of **PingNet** — a decentralized safety communication mesh for vehicles, drones, and infrastructure.
+Founder of **PingNet**, a decentralized safety communication mesh for vehicles, drones, and infrastructure.
 
 PingNet is being built to improve situational awareness and safety in environments where traditional infrastructure can fail or degrade, including tunnels, dense urban areas, disaster zones, and other GPS- or connectivity-limited environments.
 
